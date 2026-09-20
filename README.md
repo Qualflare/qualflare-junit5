@@ -244,6 +244,7 @@ one `qf collect` handles a polyglot repository:
 [cucumberjs](https://github.com/Qualflare/qualflare-cucumberjs) ·
 [pytest](https://github.com/Qualflare/qualflare-pytest) ·
 [go](https://github.com/Qualflare/qualflare-go) ·
+[maestro](https://github.com/Qualflare/qualflare-maestro) ·
 [cli](https://github.com/Qualflare/qualflare-cli)
 
 ## License
