@@ -53,6 +53,16 @@ That is why `autoPublish` is `false` and why the gate runs in full before anythi
 
 8. Bump to the next `-SNAPSHOT` and commit.
 
+## The component list
+
+The release workflow writes a list of the libraries that ship with the version. Nothing is published
+if that fails. Afterwards it puts the list (`*.cdx.json`) on the GitHub release, and creates that
+release from this version's part of `CHANGELOG.md` if there is none yet. So don't run
+`gh release create` by hand; change the notes with `gh release edit vX.Y.Z --notes-file <file>`.
+
+The GitHub release is public as soon as the workflow ends, but the bundle is not. Publish the bundle
+right away. If you drop it instead, delete the GitHub release too.
+
 ## Secrets
 
 Four repository secrets, all set through the Portal and GPG rather than generated here:
